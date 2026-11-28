@@ -23,7 +23,7 @@
       "gre": "Required for applicants not holding a Dutch degree; exempt for Dutch-degree holders. HARD FLOOR: the official requirements page states that applicants with a Quantitative score below 160 will NOT be considered. General Test only, all three sections (Verbal, Quantitative, Analytical Writing); the at-home version is accepted; GMAT is not accepted. Successful applicants are typically in the top 10% on the quantitative section. Scores valid 5 years. TI institution code 3811.",
       "other": "Strong quantitative background; max. 35 students/year; feeds into PhD at UvA/VU/Erasmus; 2 academic reference letters",
       "start": "September (typical)",
-      "deadline": "Cohort 2027-2029, reconfirmed verbatim this pass on the official deadlines page. Round 1 deadline 1 December 2026 (open to all applicant tracks; highly recommended, but NOT required, for scholarship consideration); Round 2 deadline 1 February 2027, which is the FINAL deadline for non-EEA applicants who are not at a partner school; Round 3 deadline 1 May 2027, open only to EEA applicants and to non-EEA applicants studying at a partner school; EEA students at partner schools may enquire about remaining places until 15 June 2027. All deadlines close at 23:59 Central European Time on the day of the deadline. Partner schools are VU Amsterdam, University of Amsterdam and Erasmus School of Economics.",
+      "deadline": "Cohort 2027-2029. Round 1 deadline 1 December 2026 (open to all applicant tracks; highly recommended, but not required, for scholarship consideration); Round 2 deadline 1 February 2027, which is the FINAL deadline for non-EEA applicants who are not at a partner school; Round 3 deadline 1 May 2027, open only to EEA applicants and to non-EEA applicants studying at a partner school; EEA students at partner schools may enquire about remaining places until 15 June 2027. All deadlines close at 23:59 Central European Time on the day of the deadline. Partner schools are VU Amsterdam, University of Amsterdam and Erasmus School of Economics.",
       "refs": "2 (academic)",
       "appfee": "None mentioned",
       "progfee": "Annual tuition for academic year 2027-2028: EEA citizens EUR 2,771 (statutory fee); non-EEA citizens EUR 21,200 (statutory + institutional fee). Holders of a master degree from another Dutch university also pay EUR 21,200. No tuition fees are charged during the PhD phase. Living costs estimated at EUR 1,000-1,500/month.",
@@ -38,7 +38,7 @@
       "notified_7day": true,
       "telegram_message_id": 4,
       "telegram_notified_30day": true,
-      "telegram_notified_7day": false
+      "telegram_notified_7day": true
     },
     {
       "id": "EUR-02",
@@ -407,7 +407,7 @@
       "gre": "Required for all applicants (score must be <5 years old); most successful applicants score ~166+ Quant",
       "other": "Research statement (5 prompts, ~200 words each), statement of academic purpose (~1,000 words), CV, transcripts",
       "start": "August 2026 (intro Maths/Stats course), full program starts thereafter",
-      "deadline": "MATERIAL CORRECTION this pass: the operative deadline for 2027 entry is 3 December 2026, confirmed via direct fetch of the official LSE MRes/PhD Economics programme page, which states that the funding deadline is the same as the programme application deadline. The 10 December figure previously carried here (from the 10 Dec 2025 round) is a week too late and would have caused applicants to miss the funding competition entirely.",
+      "deadline": "3 December 2026 for 2027 entry. The funding deadline is the same as the programme application deadline, so applicants who want to be considered for funding must apply by this date.",
       "refs": "2 (academic)",
       "appfee": "Not specified (fee mentioned but amount not published on this page)",
       "progfee": "2026/27 rates: Home GBP 5,238/yr; Overseas GBP 24,400/yr (waived for funded students)",
@@ -416,13 +416,13 @@
       "date_added": "2026-08-23",
       "last_updated": "2026-11-28",
       "last_change": "7-day flag tripped for the 3 December 2026 LSE deadline (5 days out)",
-      "notes": "One of the top-ranked UK econ PhDs; verify current-cycle deadline/fee figures directly on LSE site before applying, as dates shift annually.",
+      "notes": "One of the top-ranked UK econ PhDs; verify current-cycle deadline/fee figures directly on LSE site before applying, as dates shift annually. Deadline provenance (moved here from the deadline field on 28 Nov 2026, which is rendered verbatim to channel subscribers): the 3 December 2026 date for 2027 entry was established on the 2026-11-14 pass by direct fetch of the official LSE MRes/PhD Economics programme page, which states that the funding deadline is the same as the programme application deadline. The 10 December figure carried here before that came from the 10 December 2025 round and was a week too late, which would have caused applicants to miss the funding competition.",
       "urgency": "urgent",
       "notified_30day": true,
       "notified_7day": true,
       "telegram_message_id": 17,
       "telegram_notified_30day": true,
-      "telegram_notified_7day": false
+      "telegram_notified_7day": true
     },
     {
       "id": "EUR-14",
@@ -695,7 +695,7 @@
       "gre": "Not mentioned as required in the entry-requirements/how-to-apply pages checked this pass",
       "other": "Distinction-level Master's degree in Economics required, with advanced technical training in microeconomics, macroeconomics and econometrics; C1 Advanced (Grade A/B, 193+ overall) or C2 Proficiency (Grade A/B/C, 200+ overall) also accepted in place of IELTS/TOEFL; no ATAS certificate required for this course",
       "start": "1 October 2027 (Michaelmas term)",
-      "deadline": "Applications for Michaelmas 2027 entry opened 9 September 2026. Funding-competition deadline reconfirmed this pass as 8 December 2026, 23:59 GMT - applications plus all supporting documents and references must be in by then to enter the funding competition. Final application deadline 2 February 2027, 23:59 GMT, with decisions in February/March. Gates Cambridge US-resident round closed 14/15 October 2026; 8 Dec 2026 is the Gates deadline for all other citizenships.",
+      "deadline": "Applications for Michaelmas 2027 entry opened 9 September 2026. Funding-competition deadline 8 December 2026, 23:59 GMT - applications plus all supporting documents and references must be in by then to enter the funding competition. Final application deadline 2 February 2027, 23:59 GMT, with decisions in February/March. The Gates Cambridge US-resident round closed 14/15 October 2026; 8 December 2026 is the Gates deadline for all other citizenships.",
       "refs": "Not confirmed this pass",
       "appfee": "Not confirmed this pass",
       "progfee": "Not confirmed this pass",
@@ -710,7 +710,7 @@
       "notified_7day": true,
       "telegram_message_id": 69,
       "telegram_notified_30day": true,
-      "telegram_notified_7day": false
+      "telegram_notified_7day": true
     },
     {
       "id": "EUR-23",
@@ -983,7 +983,7 @@
       "gre": "Not mentioned on this page",
       "other": "Non-English-medium graduates may need to take a Graduate English Course; good undergraduate honours degree (first class or high 2:1 equivalent) or Master's, in economics or another quantitative subject",
       "start": "Not specified on this page",
-      "deadline": "For the August 2027 intake the Department of Economics deadline is 1 December 2026, reconfirmed this pass via NUS FASS and department sources; the wider FASS graduate-research application window runs 1 May 2026 - 15 December 2026. A 30 September early round (interviews late Oct/early Nov, early offers by end-November) is also referenced by NUS sources, but it has already passed for this cycle, so 1 Dec 2026 is the operative deadline. Interviews follow in January, with all outcomes released by end of March 2027.",
+      "deadline": "For the August 2027 intake the Department of Economics deadline is 1 December 2026. The wider FASS graduate-research application window runs 1 May 2026 - 15 December 2026. A 30 September early round (interviews late October/early November, early offers by end of November) has already passed for this cycle, so 1 December 2026 is the operative deadline. Interviews follow in January, with all outcomes released by the end of March 2027.",
       "refs": "Not specified",
       "appfee": "Not mentioned",
       "progfee": "Not detailed (fully funded — see funding)",
@@ -998,7 +998,7 @@
       "notified_7day": true,
       "telegram_message_id": 21,
       "telegram_notified_30day": true,
-      "telegram_notified_7day": false
+      "telegram_notified_7day": true
     },
     {
       "id": "ASA-02",
@@ -1015,7 +1015,7 @@
       "gre": "Required (\"satisfactory score\")",
       "other": "Conditional offers require official documents by end of July",
       "start": "Fall semester",
-      "deadline": "1 December 2026 - reconfirmed this pass via direct fetch of the official HKUST Economics MPhil/PhD admission page, which gives the deadline for submitting applications as 1 December, notes the online application opens mid-September, and states the Postgraduate Committee begins reviewing applications right after the deadline in early January.",
+      "deadline": "1 December 2026 is the deadline for submitting applications. The online application opens in mid-September. The Postgraduate Committee begins reviewing applications right after the deadline, in early January.",
       "refs": "Not specified",
       "appfee": "HK$180, non-refundable",
       "progfee": "HK$47,000/year (2026/27 rate, full-time or part-time)",
@@ -1024,13 +1024,13 @@
       "date_added": "2026-08-22",
       "last_updated": "2026-11-28",
       "last_change": "7-day flag tripped for the 1 December 2026 HKUST deadline (3 days out)",
-      "notes": "Seed entry Aug 2026",
+      "notes": "Seed entry Aug 2026 Deadline confirmed by direct fetch of the official HKUST Economics MPhil/PhD admission page (provenance moved out of the deadline field on 28 Nov 2026).",
       "urgency": "urgent",
       "notified_30day": true,
       "notified_7day": true,
       "telegram_message_id": 22,
       "telegram_notified_30day": true,
-      "telegram_notified_7day": false
+      "telegram_notified_7day": true
     },
     {
       "id": "ASA-03",
@@ -1047,7 +1047,7 @@
       "gre": "Not specified in scheme rules (set by individual dept/program)",
       "other": "Apply via 2 parallel channels: RGC website (choose up to 2 programmes) AND university's own online system, quoting HKPFS reference number. Selection on academic excellence, research potential, communication, leadership.",
       "start": "Typically September (Fall)",
-      "deadline": "1 December 2026 - CONFIRMED this pass via direct fetch of the official CUHK Graduate School HKPFS page: the RGC initial application closes 1 Dec 2026 at 12:00 noon Hong Kong Time and the university application closes 1 Dec 2026 at 11:59pm Hong Kong Time.",
+      "deadline": "1 December 2026. The RGC initial application closes 1 December 2026 at 12:00 noon Hong Kong Time, and the university application closes the same day at 11:59pm Hong Kong Time.",
       "refs": "Not specified in scheme rules",
       "appfee": "Not specified",
       "progfee": "Waived (see funding)",
@@ -1056,13 +1056,13 @@
       "date_added": "2026-08-22",
       "last_updated": "2026-11-28",
       "last_change": "7-day flag tripped for the 1 December 2026 HKPFS initial-application deadline (3 days out)",
-      "notes": "Seed entry Aug 2026; this is a cross-institution scheme, not a single program — apply through chosen university's Economics dept",
+      "notes": "Seed entry Aug 2026; this is a cross-institution scheme, not a single program — apply through chosen university's Economics dept Deadlines confirmed by direct fetch of the official CUHK Graduate School HKPFS page (provenance moved out of the deadline field on 28 Nov 2026).",
       "urgency": "urgent",
       "notified_30day": true,
       "notified_7day": true,
       "telegram_message_id": 23,
       "telegram_notified_30day": true,
-      "telegram_notified_7day": false
+      "telegram_notified_7day": true
     },
     {
       "id": "ASA-04",
@@ -1143,7 +1143,7 @@
       "gre": "Not mentioned",
       "other": "Two intakes/year (Spring and Autumn); international applicants without a Hitotsubashi Master's apply via an AO exam route — either general AO (2+ years work experience post-master's) or AO for international applicants with a Master's from outside Japan; admission mainly via submitted documents, interview may follow (online option for overseas applicants)",
       "start": "Spring or Autumn intake (two cycles/year)",
-      "deadline": "Spring 2027 entry CONFIRMED via a direct primary-source fetch (document \"2027econspring_E.pdf\" on www1.econ.hit-u.ac.jp, reached through a proxy that bypassed the TLS certificate error that had blocked six consecutive direct-fetch attempts): application period 24 November 2026 – 4 December 2026 (mail submissions must arrive by 17:00 JST on the final day); first-stage results ~13:00 on 18 January 2027; oral examination 4 February 2027 (via Zoom); final results ~13:00 on 12 February 2027; enrollment-fee payment window 22-26 February 2027. This replaces the long-standing unsourced '~14-17 Oct annually' estimate, which turns out to have been materially wrong. Autumn intake: opens ~April, exact window still not confirmed this pass.",
+      "deadline": "Spring 2027 entry: application period 24 November 2026 - 4 December 2026, with mail submissions required to arrive by 17:00 JST on the final day. First-stage results about 13:00 on 18 January 2027; oral examination 4 February 2027 via Zoom; final results about 13:00 on 12 February 2027; enrollment-fee payment window 22-26 February 2027. The Autumn intake opens around April, but its exact window is not yet confirmed.",
       "refs": "At least 1 recommendation letter required (AO exam route requires an English-language Letter of Recommendation, due by the same 4 Dec 2026 deadline, sent directly from the recommender's institutional email); exact number for other routes not specified",
       "appfee": "~JPY 30,000 reported (from last year's equivalent document; university-wide general graduate-school figure, not confirmed Economics-PhD-specific for the 2027 cycle)",
       "progfee": "~JPY 535,800/year reported (same caveat as application fee)",
@@ -1152,13 +1152,13 @@
       "date_added": "2026-08-22",
       "last_updated": "2026-11-28",
       "last_change": "7-day flag tripped - the Spring 2027 application window closes 4 December 2026 (6 days out)",
-      "notes": "Partially complete — fee figures are carried over from last year's equivalent document, not yet confirmed for the 2027 cycle specifically. The fetched PDF's own internal numbering (admission number prefix 'EM02' seen in search indexing) suggests it may be a combined Graduate-School-of-Economics Spring schedule covering multiple degree tracks rather than a doctoral-only notice; its recommendation-letter requirement matches the AO-exam PhD route described elsewhere on the department's English admissions page, so it's treated here as applicable to the PhD track, but a one-time manual check that this is specifically the doctoral (not master's-only) schedule would be worthwhile. This is the first time this entry's deadline has been confirmed via a direct primary-source fetch rather than an extrapolated annual pattern. Flag update 31 Oct 2026: the confirmed Spring 2027 application window opens 24 Nov 2026, which is 24 days from today, so the 30-day reminder flag was tripped this pass. All four flags had been correctly reset on the 2026-10-17 pass when the deadline was materially corrected, so this is a clean first notification on the new date rather than a re-notification.",
+      "notes": "Partially complete — fee figures are carried over from last year's equivalent document, not yet confirmed for the 2027 cycle specifically. The fetched PDF's own internal numbering (admission number prefix 'EM02' seen in search indexing) suggests it may be a combined Graduate-School-of-Economics Spring schedule covering multiple degree tracks rather than a doctoral-only notice; its recommendation-letter requirement matches the AO-exam PhD route described elsewhere on the department's English admissions page, so it's treated here as applicable to the PhD track, but a one-time manual check that this is specifically the doctoral (not master's-only) schedule would be worthwhile. This is the first time this entry's deadline has been confirmed via a direct primary-source fetch rather than an extrapolated annual pattern. Flag update 31 Oct 2026: the confirmed Spring 2027 application window opens 24 Nov 2026, which is 24 days from today, so the 30-day reminder flag was tripped this pass. All four flags had been correctly reset on the 2026-10-17 pass when the deadline was materially corrected, so this is a clean first notification on the new date rather than a re-notification. Deadline provenance (moved here from the deadline field on 28 Nov 2026, which is rendered verbatim to channel subscribers): the Spring 2027 dates come from a direct primary-source fetch of the document \"2027econspring_E.pdf\" on www1.econ.hit-u.ac.jp, reached through a proxy that bypassed the TLS certificate error which had blocked six consecutive direct-fetch attempts. These dates replaced a long-standing unsourced \"~14-17 Oct annually\" estimate that was materially wrong.",
       "urgency": "urgent",
       "notified_30day": true,
       "notified_7day": true,
       "telegram_message_id": 26,
       "telegram_notified_30day": true,
-      "telegram_notified_7day": false
+      "telegram_notified_7day": true
     },
     {
       "id": "ASA-07",
@@ -1207,7 +1207,7 @@
       "gre": "GRE or GMAT required, score <5 years old (institution codes: GRE 2482, GMAT FS2-WL-48)",
       "other": "Bachelor's with first-class honours (or equivalent), or Bachelor's + Master's from a recognized university; 3-year track with a research Master's, 4-year track without one; Economics is one of six FBE PhD fields",
       "start": "Fall semester, normally September (matriculates once a year)",
-      "deadline": "1 December 2026 - CONFIRMED this pass via direct fetch of the official HKU Business School PhD admissions page: the Main Round closes 1 December 2026, with the HKPFS-track cutoff earlier the same day at 12:00 noon Hong Kong Time. Applications opened 1 September. Late applications are considered only if places remain.",
+      "deadline": "1 December 2026 - the Main Round closes 1 December 2026, with the HKPFS-track cutoff earlier the same day at 12:00 noon Hong Kong Time. Applications opened 1 September 2026. Late applications are considered only if places remain.",
       "refs": "2 (academic referee reports, submitted directly by referees)",
       "appfee": "HK$600 (paid online via HKU Graduate School application system)",
       "progfee": "HK$49,500/year (2027-28 rate) for full-time PhD — typically waived/covered for scholarship holders",
@@ -1216,13 +1216,13 @@
       "date_added": "2026-08-23",
       "last_updated": "2026-11-28",
       "last_change": "7-day flag tripped for the 1 December 2026 HKU Main Round deadline (3 days out)",
-      "notes": "Distinct from the cross-institution HKPFS scheme already tracked (ASA-03) — nearly all admitted PhD students get baseline PGS funding here even without winning HKPFS, a broader guarantee than HKPFS alone.",
+      "notes": "Distinct from the cross-institution HKPFS scheme already tracked (ASA-03) — nearly all admitted PhD students get baseline PGS funding here even without winning HKPFS, a broader guarantee than HKPFS alone. Deadlines confirmed by direct fetch of the official HKU Business School PhD admissions page (provenance moved out of the deadline field on 28 Nov 2026).",
       "urgency": "urgent",
       "notified_30day": true,
       "notified_7day": true,
       "telegram_message_id": 28,
       "telegram_notified_30day": true,
-      "telegram_notified_7day": false
+      "telegram_notified_7day": true
     },
     {
       "id": "ASA-09",
@@ -1239,7 +1239,7 @@
       "gre": "Required (institution code 3153, department code 1801); no published hard cutoff, but absence of a score disadvantages applicants",
       "other": "Master's in economics or a related field with a strong math/stats background expected; strong bachelor's-only applicants can also apply with sufficient research potential. Official transcripts, degree certificates, a 5-page research proposal and/or working papers, resume, and typically an interview all required",
       "start": "Fall intake (standard)",
-      "deadline": "Applications opened 1 Sept 2026. Deadlines corrected and reconfirmed this pass against the official CUHK Graduate School HKPFS page: the HKPFS/RGC initial application closes 1 Dec 2026 at 12:00 noon HKT (previously recorded here as 11:59am, which was wrong) and the university application closes 1 Dec 2026 at 11:59pm HKT. Referee letters due by 4 Dec 2026.",
+      "deadline": "Applications opened 1 September 2026. The HKPFS/RGC initial application closes 1 December 2026 at 12:00 noon Hong Kong Time, and the university application closes the same day at 11:59pm Hong Kong Time. Referee letters are due by 4 December 2026.",
       "refs": "3 confidential recommendation letters",
       "appfee": "HK$500 per programme",
       "progfee": "HK$47,000 (2026/27) / HK$49,500 (2027/28)",
@@ -1248,13 +1248,13 @@
       "date_added": "2026-08-29",
       "last_updated": "2026-11-28",
       "last_change": "7-day flag tripped for the 1 December 2026 CUHK HKPFS/RGC deadline (3 days out)",
-      "notes": "New find Aug 2026; distinct from HKU (ASA-08) and the cross-institution HKPFS scheme (ASA-03) — CUHK guarantees baseline assistantship funding to all admits independent of HKPFS.",
+      "notes": "New find Aug 2026; distinct from HKU (ASA-08) and the cross-institution HKPFS scheme (ASA-03) — CUHK guarantees baseline assistantship funding to all admits independent of HKPFS. Deadline provenance (moved here from the deadline field on 28 Nov 2026, which is rendered verbatim to channel subscribers): deadlines were corrected and reconfirmed on the 2026-11-14 pass against the official CUHK Graduate School HKPFS page. The HKPFS/RGC initial cutoff had previously been recorded here as 11:59am, which was wrong - it is 12:00 noon Hong Kong Time.",
       "urgency": "urgent",
       "notified_30day": true,
       "notified_7day": true,
       "telegram_message_id": 50,
       "telegram_notified_30day": true,
-      "telegram_notified_7day": false
+      "telegram_notified_7day": true
     },
     {
       "id": "ASA-10",
@@ -2671,16 +2671,16 @@
       "program_id": "EUR-01",
       "program_name": "Research Master in Economics — Tinbergen Institute (UvA / VU / Erasmus)",
       "change_type": "Updated",
-      "details": "Reconfirmed the 1 December 2026 Round 1 deadline verbatim (23:59 CET) and corrected two material details: the GRE Quantitative minimum of 160 is a hard rejection floor rather than a competitiveness guideline, and 2027-28 tuition is EUR 2,771 (EEA) / EUR 21,200 (non-EEA), up from the figures previously carried.",
-      "notified_telegram": false
+      "details": "The 1 December 2026 Round 1 deadline is confirmed unchanged, closing at 23:59 CET. Two corrections for applicants: the GRE Quantitative score of 160 is a hard minimum - applicants scoring below it will not be considered at all, rather than merely being less competitive - and tuition for 2027-28 has risen to EUR 2,771 for EEA citizens and EUR 21,200 for non-EEA citizens. Note also that for non-EEA applicants who are not at a partner school, 1 February 2027 is the final deadline: there is no May round.",
+      "notified_telegram": true
     },
     {
       "date": "2026-11-28",
       "program_id": "EUR-29",
       "program_name": "Economics PhD (Graduate Teaching Fellowship) — University of Liverpool (Management School)",
       "change_type": "Updated",
-      "details": "Round one of the Graduate Teaching Fellowship closed on 27 November 2026; a second funding call is promised for this academic year but no date has been published yet, so the entry is now tba with its reminder flags reset for the next round.",
-      "notified_telegram": false
+      "details": "Round one of the Graduate Teaching Fellowship closed on 27 November 2026, as its expression-of-interest deadline has now passed. A second funding call is promised for this academic year, but no date for it has been published yet.",
+      "notified_telegram": true
     }
   ]
 }

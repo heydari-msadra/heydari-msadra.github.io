@@ -5,7 +5,7 @@
     "coverage_note": "Master's and PhD programs in Economics across Europe, Asia, and Australia that offer some form of funding (scholarship, stipend, tuition waiver, or assistantship). Started as a curated seed list, not an exhaustive census; grows and refreshes over periodic automated passes.",
     "repec_source": "https://ideas.repec.org/top/top.econdept.html",
     "repec_snapshot": "September 2026",
-    "program_count": 49
+    "program_count": 51
   },
   "programs": [
     {
@@ -1575,6 +1575,70 @@
       "telegram_message_id": 162,
       "telegram_notified_30day": false,
       "telegram_notified_7day": false
+    },
+    {
+      "id": "EUR-34",
+      "degree": "PhD",
+      "name": "Vilfredo Pareto Doctoral Program in Economics",
+      "uni": "University of Turin / Collegio Carlo Alberto",
+      "repec_rank": "#128 (Universita degli Studi di Torino, Dipartimento di Economia e Statistica \"Cognetti de Martiis\", RePEc IDEAS October 2026 snapshot). Collegio Carlo Alberto has no separately confirmed standalone listing.",
+      "region": "Europe",
+      "country": "Italy",
+      "city": "Turin",
+      "link": "https://www.phdpareto.carloalberto.org/",
+      "ielts": "No minimum score published. English certificates are listed only as optional supporting documents at the expression-of-interest stage.",
+      "toefl": "No minimum score published. Mentioned only as an optional supporting certificate (\"Other relevant certificates (i.e., GRE, TOEFL, etc.) if available\").",
+      "gre": "Not a stated requirement. The GRE appears only as an optional supporting certificate at the expression-of-interest stage.",
+      "other": "Open to applicants of all ages and nationalities holding a second-level (Master's-level) degree granting access to PhD study. Three curricula: Economics (ECON), Economics & Complexity (ECOM), and Theoretical Economics, Finance and Statistics (TEFS). The expression-of-interest stage asks for a CV, a brief 3-5 page research proposal within one of 17 listed research themes, and a proposed supervisor from the teaching committee. An expression of interest does not replace the official application, which must still be submitted.",
+      "start": "1 November (official start of the programme). Preparatory review courses begin in late August/early September, followed by core courses.",
+      "deadline": "The 2026-27 cycle has closed (it ended 9 June 2026 at 12:00 noon Italian time). For the 2027-28 cycle: expressions of interest open in January 2027, and the official call for applications will be published in Spring 2027. The programme's general schedule puts the official call in May, selection and interviews in June/July, and the start of the programme on 1 November. No exact date for the 2027-28 application deadline has been published yet.",
+      "refs": "2 letters of recommendation at the expression-of-interest stage, sent directly by the referees to the programme. The official call's own requirement is not yet published for the 2027-28 cycle.",
+      "appfee": "Not specified - no application fee is mentioned on the programme pages.",
+      "progfee": "EUR 157 per year in tuition fees. Fee waiver conditions are governed by specific international agreements/MoUs.",
+      "funding_status": "Yes - 4-year scholarship for admitted students",
+      "funding_detail": "Admitted students receive a 4-year full-time scholarship paid by the University/Ministry of Education, worth EUR 17,500 gross per year (EUR 15,503 net), paid monthly and renewed automatically each year on completion of that year's required activities. The scholarship starts on 1 November. All admitted students also receive EUR 7,000 in research funds over the four years for conferences, workshops and summer/winter schools. The monthly amount increases by 50% during visiting periods at other institutions (1 to 18 months). Those attending the September-October preparatory courses in person receive a further top-up from the Fondazione Collegio Carlo Alberto, subject to budget. Teaching and research assistantships are also available.",
+      "date_added": "2026-11-28",
+      "last_updated": "2026-11-28",
+      "last_change": "Added (new find)",
+      "notes": "New find 28 Nov 2026, verified against the official programme pages. A four-year doctoral programme awarded by the University of Turin; the Collegio Carlo Alberto hosts student offices and research activities as a collaborating institution rather than a co-awarding one. The funding is unusually clear and generous for an Italian programme and goes to admitted students as a matter of course. Three things to be aware of before applying: (1) the formal entry requirements, English-test minimums and GRE policy are genuinely not published anywhere on the programme site - the only requirement detail available concerns the expression-of-interest stage, so do not assume the EOI list is the full official requirement; (2) the funding page says \"Admitted students receive\" the scholarship without the word \"all\", although it does say \"All admitted students\" for the research funds; (3) the published timeline is explicitly a general schedule (\"With small year by year variations\") and carries no year labels, so its May / June-July / November steps are a pattern rather than 2027 dates. The expression-of-interest window is currently published only as the month \"January 2027\", with no opening day and no closing date, so check the official page in early January 2027 for the exact window. Maintenance note: this site edits pages in place while keeping old URLs, so a page slug is not a reliable guide to which cycle it describes - judge currency by the visible text.",
+      "urgency": "later",
+      "notified_30day": false,
+      "notified_7day": false,
+      "telegram_message_id": 174,
+      "telegram_notified_30day": false,
+      "telegram_notified_7day": false
+    },
+    {
+      "id": "EUR-35",
+      "degree": "PhD",
+      "name": "Doctoral Program in Economics (Munich Graduate School of Economics, MGSE)",
+      "uni": "Ludwig-Maximilians-Universität München (LMU Munich)",
+      "repec_rank": "#70 (Ludwig-Maximilians-Universitaet Muenchen, Volkswirtschaftliche Fakultaet, RePEc IDEAS October 2026 snapshot). MGSE is a sub-unit of that faculty and is listed separately without a reliably readable rank.",
+      "region": "Europe",
+      "country": "Germany",
+      "city": "Munich",
+      "link": "https://www.econ.lmu.de/en/faculty/mgse/index.html",
+      "ielts": "IELTS is accepted as proof of English alongside TOEFL. No minimum score is published.",
+      "toefl": "Mandatory unless you are a native English speaker or completed your Master's at an English-speaking institution. No minimum score is published.",
+      "gre": "MANDATORY for all applicants. Expected to score at or above the 80th percentile on the quantitative section; the typical successful candidate is around or above the 90th percentile. These are percentiles, not scaled scores. Scores must come directly from ETS (MGSE code 1883) - screenshots are not accepted. GMAT is not accepted.",
+      "other": "Standard entry requirement is a completed Master's degree in economics passed with distinction (minimum average grade of 2.5 in the German system); related quantitative fields such as statistics, mathematics and physics are also welcome. Applicants with unfinished degrees may apply with a preliminary grade report, with proof of completion due around mid-to-late September. Requires a one-page motivation letter and a two-page CV, both in English; no full research proposal. An APS certificate is required for graduates of Chinese universities. Full-time only - part-time study is explicitly excluded. Taught entirely in English and German is not required for admission, though second-year candidates may be asked to teach undergraduate tutorials in German. Stated admission rate is 2-5% of applicants. Degree awarded: Dr. oec. publ.",
+      "start": "October. The programme usually takes 4 years (described elsewhere as designed for four years, and as typically completed within 4-5 years).",
+      "deadline": "The call for the 2027 intake has NOT yet been published. As of 28 November 2026 the application portal is closed and the previous cycle's results have already been communicated. For reference, the most recent cycle's call was published on 17 December 2025 with an application deadline of 31 January 2026, for fully funded positions starting October 2026. A comparable call for an October 2027 intake would therefore be expected to appear around December 2026 with a late-January 2027 deadline, but no 2027 date is published anywhere on the official pages and that expectation should not be relied upon.",
+      "refs": "2 academic referees, whose contact details are supplied in the application and who have agreed in advance to write a letter of recommendation.",
+      "appfee": "Not specified - no application fee is mentioned.",
+      "progfee": "No tuition fees are charged. Enrolled students pay a semi-annual student registration fee, the amount of which is not published. Enrolment at LMU Munich is not mandatory in order to pursue the doctorate.",
+      "funding_status": "Yes - no external or self-financed positions are offered",
+      "funding_detail": "Doctoral researchers are generally paid on a 75% position under the German TV-L E13 public-sector scheme, stated by the programme as approximately EUR 2,130 net per month (EUR 3,141 gross), or they receive a roughly equivalent scholarship. Funding comes either as a staff contract with the Department or an affiliated research institute, or as a scholarship covering living expenses. The MGSE states it offers no external or self-financed doctoral positions, which implies every admitted student is funded by one route or the other, though no page says so in those words. Funding duration is not published. A staff contract carries a teaching/working obligation and a second job is not permitted.",
+      "date_added": "2026-11-28",
+      "last_updated": "2026-11-28",
+      "last_change": "Added (new find)",
+      "notes": "New find 28 Nov 2026, verified against the official MGSE pages. One of the strongest German economics doctoral programmes - LMU's economics faculty sits at RePEc #70, ahead of Frankfurt and Mannheim. Funding is effectively universal: the MGSE states it offers no external or self-financed doctoral positions, so an admitted student is funded either by a staff contract or by a scholarship. TIMING - IMPORTANT: the only deadline published on the live pages is 31 January 2026 for the October 2026 intake, and that cycle has closed. No call for a 2027 intake exists yet, which is why this entry is marked tba and no deadline reminder has been set - a reminder against an inferred date would be a reminder for a deadline nobody has published. The equivalent call appeared on 17 December 2025 last cycle, so mid-December 2026 is the time to watch for the new one, and the date it states is the authoritative one. Note the Master in Quantitative Economics (MQE) at the same university is a different, unfunded programme that was reviewed and not added to this ledger; this entry is the funded doctoral programme only.",
+      "urgency": "tba",
+      "notified_30day": false,
+      "notified_7day": false,
+      "telegram_message_id": 175,
+      "telegram_notified_30day": false,
+      "telegram_notified_7day": false
     }
   ],
   "change_log": [
@@ -2680,6 +2744,22 @@
       "program_name": "Economics PhD (Graduate Teaching Fellowship) — University of Liverpool (Management School)",
       "change_type": "Updated",
       "details": "Round one of the Graduate Teaching Fellowship closed on 27 November 2026, as its expression-of-interest deadline has now passed. A second funding call is promised for this academic year, but no date for it has been published yet.",
+      "notified_telegram": true
+    },
+    {
+      "date": "2026-11-28",
+      "program_id": "EUR-34",
+      "program_name": "Vilfredo Pareto Doctoral Program in Economics — University of Turin / Collegio Carlo Alberto",
+      "change_type": "Added (new find)",
+      "details": "Added to the ledger this pass after verification against the official programme pages.",
+      "notified_telegram": true
+    },
+    {
+      "date": "2026-11-28",
+      "program_id": "EUR-35",
+      "program_name": "Doctoral Program in Economics (Munich Graduate School of Economics, MGSE) — Ludwig-Maximilians-Universität München (LMU Munich)",
+      "change_type": "Added (new find)",
+      "details": "Added to the ledger this pass after verification against the official programme pages.",
       "notified_telegram": true
     }
   ]

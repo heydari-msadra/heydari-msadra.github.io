@@ -1285,7 +1285,7 @@
       "notified_30day": true,
       "notified_7day": false,
       "telegram_message_id": 85,
-      "telegram_notified_30day": false,
+      "telegram_notified_30day": true,
       "telegram_notified_7day": false
     },
     {
@@ -2768,7 +2768,7 @@
       "program_name": "Research Master in Economics — Tinbergen Institute (UvA / VU / Erasmus)",
       "change_type": "Updated",
       "details": "Round 1 closed on 1 December 2026. The operative deadline is now Round 2 on 1 February 2027, which is the final round for non-EEA applicants who are not at a partner school. Reminder flags reset for the new date.",
-      "notified_telegram": false
+      "notified_telegram": true
     },
     {
       "date": "2026-12-05",
@@ -2776,7 +2776,7 @@
       "program_name": "MRes/PhD in Economics — London School of Economics (LSE)",
       "change_type": "Updated",
       "details": "The 3 December 2026 deadline for 2027 entry has passed. On LSE's annual pattern the next deadline is expected in early December 2027 for 2028 entry, with the funding deadline again the same date. Reminder flags reset for the next cycle.",
-      "notified_telegram": false
+      "notified_telegram": true
     },
     {
       "date": "2026-12-05",
@@ -2784,7 +2784,7 @@
       "program_name": "PhD in Economics — National University of Singapore (NUS)",
       "change_type": "Updated",
       "details": "The 1 December 2026 deadline for the August 2027 intake has passed. The next Economics cycle is expected to run 1 April to 1 December 2027 for August 2028 entry. Confirmed that the departmental 1 December deadline governs and the wider FASS window running to 15 December does not extend it. Reminder flags reset.",
-      "notified_telegram": false
+      "notified_telegram": true
     },
     {
       "date": "2026-12-05",
@@ -2792,7 +2792,7 @@
       "program_name": "MPhil/PhD in Economics — Hong Kong University of Science and Technology (HKUST)",
       "change_type": "Updated",
       "details": "The 1 December 2026 application deadline has passed; the Postgraduate Committee reviews applications in early January. The next cycle is expected to open in mid-September 2027 with a deadline around 1 December 2027. Reminder flags reset.",
-      "notified_telegram": false
+      "notified_telegram": true
     },
     {
       "date": "2026-12-05",
@@ -2800,7 +2800,7 @@
       "program_name": "Hong Kong PhD Fellowship Scheme (HKPFS) — Hong Kong universities incl. CUHK / HKUST / HKU / CityU (Economics eligible)",
       "change_type": "Updated",
       "details": "The 2027/28 round closed on 1 December 2026. 400 fellowships will be awarded for 2027/28 and results are announced in May 2027. The 2028/29 round is expected to run from around 1 September to 1 December 2027. Reminder flags reset.",
-      "notified_telegram": false
+      "notified_telegram": true
     },
     {
       "date": "2026-12-05",
@@ -2808,7 +2808,7 @@
       "program_name": "Graduate School of Economics (PhD) — Hitotsubashi University",
       "change_type": "Updated",
       "details": "The Spring 2027 entry window closed on 4 December 2026. First-stage results for that cohort are due about 13:00 on 18 January 2027, with the oral examination on 4 February and final results on 12 February 2027. The next live cycle is the Autumn 2027 intake, opening around April 2027. Reminder flags reset.",
-      "notified_telegram": false
+      "notified_telegram": true
     },
     {
       "date": "2026-12-05",
@@ -2816,7 +2816,7 @@
       "program_name": "PhD in Business (Economics track) — University of Hong Kong (Faculty of Business and Economics)",
       "change_type": "Updated",
       "details": "The Main Round for 2027/28 entry closed on 1 December 2026. Late applications are considered only if places remain, so it may still be worth contacting the Faculty directly. The next cycle is expected to open around 1 September 2027. Reminder flags reset.",
-      "notified_telegram": false
+      "notified_telegram": true
     },
     {
       "date": "2026-12-05",
@@ -2824,7 +2824,7 @@
       "program_name": "PhD in Economics — Chinese University of Hong Kong (CUHK), Department of Economics",
       "change_type": "Updated",
       "details": "The 2027/28 round closed on 1 December 2026 and referee letters were due by 4 December. The next cycle is expected to open around 1 September 2027 with a deadline around 1 December 2027. Reminder flags reset.",
-      "notified_telegram": false
+      "notified_telegram": true
     },
     {
       "date": "2026-12-05",
@@ -2832,7 +2832,7 @@
       "program_name": "Doctoral Program in Economics (Munich Graduate School of Economics, MGSE) — Ludwig-Maximilians-Universität München (LMU Munich)",
       "change_type": "Updated",
       "details": "The call for the October 2027 intake is now open - the application tool runs 2 December 2026 to 31 January 2027. This replaces the \"call not yet published\" status this entry has carried since it was added, and urgency moves from tba to soon. Applications are accepted only through the online portal.",
-      "notified_telegram": false
+      "notified_telegram": true
     },
     {
       "date": "2026-12-05",
@@ -2840,7 +2840,7 @@
       "program_name": "Rome Economics Doctorate (RED) — Einaudi Institute for Economics and Finance (EIEF), in partnership with Luiss, Sapienza University of Rome, and Tor Vergata University of Rome",
       "change_type": "Updated",
       "details": "The call for a.y. 2027/28 is now OPEN with a confirmed deadline of 15 January 2027, superseding the closed 2026/27 round. Funding is now confirmed from the official site: a four-year scholarship of about EUR 1,200 net per month plus a possible fifth year, and about EUR 1,500 per year of research funds. GRE General Test is required and at least two references are needed; English certification is optional supplementary material.",
-      "notified_telegram": false
+      "notified_telegram": true
     },
     {
       "date": "2026-12-05",
@@ -2848,7 +2848,7 @@
       "program_name": "PhD Programme in Economics — University of Copenhagen (Department of Economics)",
       "change_type": "Updated",
       "details": "The December advertisement that was expected to settle this programme's deadline has NOT appeared - as of 5 December 2026 the Faculty of Social Sciences states there are no open PhD scholarships. A third conflicting date has also turned up: the department's own scholarships page says deadlines are \"at around May 1\", against the 15 January on its page for applicants and February on the faculty timeline. Urgency moved from soon to tba because no date can be relied on. The operative date will be whatever the eventual job advertisement prints.",
-      "notified_telegram": false
+      "notified_telegram": true
     }
   ]
 }

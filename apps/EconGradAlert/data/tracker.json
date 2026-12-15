@@ -1414,7 +1414,7 @@
       "notified_7day": true,
       "telegram_message_id": 32,
       "telegram_notified_30day": true,
-      "telegram_notified_7day": false
+      "telegram_notified_7day": true
     },
     {
       "id": "AUS-05",
@@ -2856,7 +2856,7 @@
       "program_name": "PhD in Economics — University of Sydney",
       "change_type": "Deadline reminder",
       "details": "7-day reminder: the international RTP submission deadline of 18 December 2026 is now 3 days out, reconfirmed word-for-word this pass against the official RTP international page, as was the AUD 44,293 (2027 rate) stipend. The page publishes no time of day or timezone, so treat the deadline as end of day Sydney time at the latest. Note that '17 December 2026' appearing on the same table is an outcomes date for the already-closed Research Period 1 & 2 round, not a deadline. Domestic applicants are unaffected: their next round closes 19 March 2027.",
-      "notified_telegram": false
+      "notified_telegram": true
     },
     {
       "date": "2026-12-15",
@@ -2864,7 +2864,7 @@
       "program_name": "PhD in Economics — University of Cambridge",
       "change_type": "Updated",
       "details": "The 8 December 2026 funding-competition deadline has passed, along with the Gates Cambridge deadline for citizenships outside the US-resident round. The operative date is now the final application deadline of 2 February 2027, 23:59 GMT: applying by then still secures full consideration for admission, but not for the main funding competition, so applicants from here should budget for self-funding or an external scholarship. Reminder flags reset to track the new date.",
-      "notified_telegram": false
+      "notified_telegram": true
     },
     {
       "date": "2026-12-15",
@@ -2872,7 +2872,7 @@
       "program_name": "PhD in Economics (Research and Teaching Scholarships) — University of Edinburgh",
       "change_type": "Updated",
       "details": "Re-verified against the School of Economics fees and funding pages, with three changes worth knowing. A SECOND scholarship round was found that this ledger did not have: if no offer can be made in the 2 February 2027 first round, a second round closes 23 June 2027. The '23:59 UK time' previously recorded on the first-round deadline is not published anywhere on the page and has been dropped. And the School now warns that funding for the 2027/2028 session is still being confirmed, so the dates and award terms could change. The reference requirement is also narrower than recorded: contact details for two referees who may be contacted, not two letters at submission.",
-      "notified_telegram": false
+      "notified_telegram": true
     }
   ]
 }

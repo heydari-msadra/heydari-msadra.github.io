@@ -16,6 +16,17 @@ $claudeExe = Join-Path $env:USERPROFILE ".local\bin\claude.exe"
 $taskFile = Join-Path $appDir "AGENT_TASK.md"
 $settingsFile = Join-Path $appDir "agent-settings.json"
 $logFile = Join-Path $appDir "update_log.txt"
+$tokenFile = Join-Path $appDir "githide\claude_token.txt"
+
+# Use a long-lived token instead of relying on the interactive OAuth session,
+# which expired unattended twice (2026-11-14, 2026-12-12) ~4 weeks apart and
+# only "healed" because a human happened to open an interactive session in
+# between. The token file is git-ignored (apps/EconGradAlert/githide/*) and
+# never touches a command line, so it can't leak via shell history or a
+# process listing; only this process's own environment sees it.
+if (Test-Path $tokenFile) {
+    $env:CLAUDE_CODE_OAUTH_TOKEN = (Get-Content -Path $tokenFile -Raw).Trim()
+}
 
 $taskContent = Get-Content -Path $taskFile -Raw
 $prompt = @"

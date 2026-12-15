@@ -264,13 +264,48 @@ checking today's actual date — several judgment calls below depend on it.
 Remember the hard boundary from the top of this file: nothing outside
 `apps/EconGradAlert/` gets touched.
 
-**Step 1 — Create the branch, then read current state**
-**Do this before any Edit call this run makes, not at the end:**
-- `git fetch origin` then `git checkout main` then `git reset --hard origin/main`
-  — get onto a clean, up-to-date `main`. Safe here specifically *because*
-  it's the very first thing you do, before touching any files.
-- `git checkout -b econgrad-update-<YYYY-MM-DD>` (if that name is already
-  taken by a previous run today, append `-b`, `-c`, etc.)
+**Step 1 — Find the right base, create the branch, then read current state**
+**Do this before any Edit call this run makes, not at the end.**
+
+**Never blindly `git reset --hard origin/main`.** A prior run's branch can
+still be unmerged and sitting ahead of `main` — resetting past it discards
+real work, including live `telegram_message_id` state, which would cause
+the next `telegram_sync.py` run to re-post those programs as *duplicate*
+root messages to real subscribers. This happened repeatedly (branches
+piling up unmerged for weeks at a time) before this step existed — don't
+rely on a memory note to catch it each time, this check is mandatory every
+run:
+
+```
+git fetch origin
+```
+```
+python -c "
+import subprocess
+remotes = subprocess.run(['git','branch','-r'], capture_output=True, text=True).stdout.split()
+candidates = [r.strip() for r in remotes if 'origin/econgrad-update-' in r]
+safe = []
+for c in candidates:
+    r = subprocess.run(['git','merge-base','--is-ancestor','origin/main', c])
+    if r.returncode == 0:
+        safe.append(c)
+base = sorted(safe)[-1] if safe else 'origin/main'
+print('BASE:', base)
+"
+```
+(Run from the repo root — check `pwd` first if unsure, per the cwd note in
+§6/environment memory.) Branch names sort correctly because they end in
+`YYYY-MM-DD`, so the lexicographically-last one that's a fast-forward
+descendant of `origin/main` is the newest safe base. If none qualify, the
+script prints `origin/main` itself.
+
+- `git checkout -b econgrad-update-<YYYY-MM-DD> <that base>` (today's date;
+  if that name is already taken by a previous run today, append `-b`,
+  `-c`, etc.)
+- **If the base was not `origin/main`**, say so plainly in your Step 9
+  summary — it means prior runs are still unmerged and piling up, which
+  the user needs to know regardless of whether this run's own work is
+  otherwise clean.
 
 Only once you're on that branch: read `apps/EconGradAlert/data/tracker.json`
 and `data/alertqueue.json`. Parse `tracker.json` against the schema in

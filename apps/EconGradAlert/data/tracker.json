@@ -4,7 +4,7 @@
     "last_full_update": "2026-12-19",
     "coverage_note": "Master's and PhD programs in Economics across Europe, Asia, and Australia that offer some form of funding (scholarship, stipend, tuition waiver, or assistantship). Started as a curated seed list, not an exhaustive census; grows and refreshes over periodic automated passes.",
     "repec_source": "https://ideas.repec.org/top/top.econdept.html",
-    "repec_snapshot": "September 2026",
+    "repec_snapshot": "November 2026",
     "program_count": 53
   },
   "programs": [
@@ -97,11 +97,11 @@
       "last_updated": "2026-11-14",
       "last_change": "Call for 2027-28 entry now open; 15 Jan 2027 deadline reconfirmed",
       "notes": "Seed entry Aug 2026; the 2027-28 deadline that was pending announcement is now confirmed (15 Jan 2027, 14:00 CET), so this entry no longer needs watching for a date. IELTS/TOEFL, references and application fee are still not stated on the pages checked.",
-      "urgency": "soon",
+      "urgency": "urgent",
       "notified_30day": true,
       "notified_7day": false,
       "telegram_message_id": 7,
-      "telegram_notified_30day": false,
+      "telegram_notified_30day": true,
       "telegram_notified_7day": false
     },
     {
@@ -129,11 +129,11 @@
       "last_updated": "2026-11-21",
       "last_change": "Deadline confirmed as standing policy; stipend rising to EUR 1,610 from Oct 2027",
       "notes": "Verified against the official apply page, FAQ, doctoral-program and funding-fees pages this pass. Structure is a two-year MSc in Economics (Economic Research specialization) leading into the doctoral program; October entry only, no summer-semester start. Selected applicants may get a 15-minute Zoom interview. APS certificate required for enrolment if the most recent degree is from China, India or Vietnam. Application fee and semester contribution are not stated on any of the four pages checked.",
-      "urgency": "soon",
+      "urgency": "urgent",
       "notified_30day": true,
       "notified_7day": false,
       "telegram_message_id": 8,
-      "telegram_notified_30day": false,
+      "telegram_notified_30day": true,
       "telegram_notified_7day": false
     },
     {
@@ -193,11 +193,11 @@
       "last_updated": "2026-11-21",
       "last_change": "15 January 2027 first-round deadline confirmed verbatim; 2027-28 applications open",
       "notes": "Deadline and open status confirmed verbatim this pass against bse.eu/masters-degrees/admissions. One-year programs, 60 ECTS, taught in English, starting early September and finishing in July. Tuition fee amount is still not published on the admissions or masters-degrees pages. Funding percentages and the EUR 550,000 figure come from the fetched page but from its model-summarized tail rather than verbatim text, so treat those as indicative; the 15 January 2027 date itself is verbatim.",
-      "urgency": "soon",
+      "urgency": "urgent",
       "notified_30day": true,
       "notified_7day": false,
       "telegram_message_id": 10,
-      "telegram_notified_30day": false,
+      "telegram_notified_30day": true,
       "telegram_notified_7day": false
     },
     {
@@ -357,7 +357,7 @@
       "notified_30day": true,
       "notified_7day": false,
       "telegram_message_id": 15,
-      "telegram_notified_30day": false,
+      "telegram_notified_30day": true,
       "telegram_notified_7day": false
     },
     {
@@ -481,11 +481,11 @@
       "last_updated": "2026-11-21",
       "last_change": "15 January deadline confirmed as published standing rule; GRE requirement clarified as two-tier",
       "notes": "Verified this pass against the UZH how-to-apply page, the FAQ, the programme page and the application portal welcome page. Only online applications via the portal are considered. Master’s holders apply to PhD Track B, strong Bachelor’s-only applicants to Track C (Fast Track); MAS/EMBA/MBA degrees do not qualify. Track B applicants may apply if the Master’s is awarded after the deadline but before courses start. No pre-application supervisor contact - the process is centralised and a supervisor is chosen in year two. All applicants are informed by the end of April. Compulsory pre-sessional Introductory Maths course starts mid-August. Stipend amount, funding duration and the number of reference letters are all still unpublished on these pages; the linked application checklist PDF is labelled 2021-2022 and could not be read.",
-      "urgency": "soon",
+      "urgency": "urgent",
       "notified_30day": true,
       "notified_7day": false,
       "telegram_message_id": 19,
-      "telegram_notified_30day": false,
+      "telegram_notified_30day": true,
       "telegram_notified_7day": false
     },
     {
@@ -641,11 +641,11 @@
       "last_updated": "2026-11-21",
       "last_change": "15 January 2027 (CET) deadline confirmed verbatim; separate 19 Jan referee deadline recorded",
       "notes": "The \"reconfirm the exact date closer to the next cycle\" caveat carried since September has now been resolved - the 2027 date is published verbatim on the application page. A near-term item for prospective applicants: an online information session is scheduled for 2 December 2026, 12:30-14:00 CET, with a Zoom registration link on the application page. Entry requires a master’s in economics or business studies, or a related quantitative field with sufficient economics/business background; bachelor’s-only applicants must also apply to a parallel master’s programme with a fast-track option. Other documents: motivation letter (max 2 pages), detailed CV without photograph, transcripts and certificates, all in English. No supervisor contact is needed before applying. Application fee is not mentioned on the application page or the FAQ.",
-      "urgency": "soon",
+      "urgency": "urgent",
       "notified_30day": true,
       "notified_7day": false,
       "telegram_message_id": 45,
-      "telegram_notified_30day": false,
+      "telegram_notified_30day": true,
       "telegram_notified_7day": false
     },
     {
@@ -769,11 +769,11 @@
       "last_updated": "2026-12-19",
       "last_change": "Re-verified ahead of the 30-day reminder: 15 January 2027 deadline unchanged and the round is open, but a published 23:59 CET cutoff and the EUR 30 application fee were both missing from this entry and are now recorded.",
       "notes": "New find Sep 2026; distinct from EUR-17 (Vienna Graduate School of Economics, University of Vienna / WU Vienna) even though CEU's Economics PhD sits inside the same Vienna Economics Graduate Center cooperation — CEU is a separate degree-awarding institution with its own admissions round and its own scholarship. Funding is unusually clean for Europe: full tuition plus a stated monthly stipend figure for the full 48 months, awarded automatically from the admissions round rather than via a separate competition. The gross-vs-net distinction matters here because the stipend is taxable in Austria. Start date and application fee are still unconfirmed.",
-      "urgency": "soon",
+      "urgency": "urgent",
       "notified_30day": true,
       "notified_7day": false,
       "telegram_message_id": 83,
-      "telegram_notified_30day": false,
+      "telegram_notified_30day": true,
       "telegram_notified_7day": false
     },
     {
@@ -801,11 +801,11 @@
       "last_updated": "2026-12-05",
       "last_change": "2027/28 call is open with a confirmed 15 January 2027 deadline; stipend and research-funding figures confirmed on the official site",
       "notes": "Added Oct 2026 - the 'Rome Economics Doctorate', a joint PhD programme across EIEF (a Bank of Italy-funded research institute) and three Rome universities (Luiss, Sapienza, Tor Vergata). Status updated 5 Dec 2026: the a.y. 2027/28 call is now OPEN (announced 5 October 2026) with a deadline of 15 January 2027, replacing the closed 2026/27 round and confirming what had been carried only as a recurring 15 January pattern. The funding figures previously flagged as unverified aggregator numbers (EUR 16,243 / EUR 22,171.88 gross per year from wemakescholars.com) have been REPLACED with the official site's own figures: about EUR 1,200 net per month over four years plus about EUR 1,500 per year in research funds. Two gaps remain: the official pages publish no time of day or timezone for the deadline, no application fee, no tuition/fee information, and no explicit programme start date (the teaching calendar implies a September start but is printed for a.y. 2026/27). English-language certification is optional supplementary material rather than a gated requirement, which is unusual and worth noting for applicants.",
-      "urgency": "soon",
+      "urgency": "urgent",
       "notified_30day": true,
       "notified_7day": false,
       "telegram_message_id": 88,
-      "telegram_notified_30day": false,
+      "telegram_notified_30day": true,
       "telegram_notified_7day": false
     },
     {
@@ -1533,7 +1533,7 @@
       "deadline": "Two admission rounds: 15 September 2026 for the early admission round, now closed, and 15 January 2027 for the main admission round. 15 January 2027 is therefore the operative deadline for the August 2027 start.",
       "funding_status": "Yes - fully funded salaried position",
       "funding_detail": "PhD Research Scholar positions are salaried: the annual salary is quoted by NHH at NOK 565,000 (roughly EUR 48,150 / USD 55,940) and the programme is fully funded for three or four years, with no tuition. A bonus of NOK 30,000 is paid if the thesis is submitted before the employment contract expires, payable after conferment of the degree. Salary and duration figures come from NHH departmental PhD-position pages rather than the central admission page, so treat the exact figure as indicative and subject to annual pay revision.",
-      "urgency": "soon",
+      "urgency": "urgent",
       "notified_30day": true,
       "notified_7day": false,
       "date_added": "2026-11-14",
@@ -1541,7 +1541,7 @@
       "last_change": "Added (new find)",
       "notes": "New find Nov 2026. The highest-RePEc-ranked Nordic economics department not previously in this tracker (#110, September 2026). Structurally different from most entries: this is an employed position rather than a scholarship, so the funding is a salary with full employee benefits and there is no tuition at all. Note the GRE/GMAT requirement, which is unusual among European entries here and is a hard requirement rather than optional. Deadlines and all admission requirements were primary-sourced; only the salary figure is from a secondary NHH page.",
       "telegram_message_id": 148,
-      "telegram_notified_30day": false,
+      "telegram_notified_30day": true,
       "telegram_notified_7day": false
     },
     {
@@ -1565,7 +1565,7 @@
       "progfee": "Covered by a fee waiver for students offered a place",
       "funding_status": "Yes - automatic with an offer of a place",
       "funding_detail": "\"All students offered a place on the programme will also be offered financial support consisting of a fee waiver and a maintenance award\", with no separate scholarship application required. The scholarship applies across both stages of the 2+4 MRes/PhD structure subject to progression criteria, and if an external award (ESRC, Warwick Chancellor’s International Scholarship) is not secured at PhD stage the departmental scholarship continues through the PhD. The maintenance award amount is NOT published on any of the departmental, central course, or scholarship terms-and-conditions pages. Coverage is not quite universal - the central course page says \"The majority of students offered a place\", and the department notes a small number of self-funding places. No teaching is required during the MRes; on the PhD, students are expected to teach a small number of hours per week.",
-      "urgency": "soon",
+      "urgency": "urgent",
       "notified_30day": true,
       "notified_7day": false,
       "date_added": "2026-11-21",
@@ -1573,7 +1573,7 @@
       "last_change": "Added (new find)",
       "notes": "Added this pass after discovering that EUR-14, which carries a Warwick entry, actually tracks the separate Warwick Business School MRes/PhD in Finance & Economics. Warwick runs two distinct doctoral programmes with different deadlines, and this one - the Department of Economics MRes/PhD in Economics - is the pure Economics programme and the better-documented of the two: its 15 January 2027 deadline is confirmed verbatim on two official pages, whereas the WBS date could only be read from a model-extracted summary. EUR-14 has been kept and annotated rather than overwritten, so the existing thread keeps its identity. Applications are open right now (opened 1 November 2026). Contact: enquiries.econphd@warwick.ac.uk, +44 (0)24765 73452. Pages verified: the departmental MRes/PhD admissions-and-application page, the MRes/PhD programmes overview, the central warwick.ac.uk/study course page, and the PhD terms-and-conditions page.",
       "telegram_message_id": 162,
-      "telegram_notified_30day": false,
+      "telegram_notified_30day": true,
       "telegram_notified_7day": false
     },
     {
@@ -1661,15 +1661,15 @@
       "progfee": "None for PhD study. SSE’s tuition page lists \"PhD programs: free of charge\" and EU/EEA/Swiss passport holders are not charged tuition at all, so doctoral study is fee-free regardless of citizenship — unlike the BSc and MSc, which cost SEK 360,000 per programme for fee-payers.",
       "funding_status": "Yes — guaranteed tax-free scholarship for every admitted student",
       "funding_detail": "All admitted PhD students are guaranteed funding throughout the five-year programme, receiving a tax-free scholarship of SEK 26,000 per month on admission. No separate scholarship application is needed, tuition is nil and there is no application fee, so the package is unusually clean by European standards. Two published caveats belong on the record. The programme page says \"Funding levels may change in later years of the program\" and gives no later-year figures. And SSE’s central tuition-and-fees page conditions the guarantee on \"satisfactory performance as determined by the faculty\" — a condition the Economics page itself does not mention.",
-      "urgency": "soon",
+      "urgency": "urgent",
       "notified_30day": true,
       "notified_7day": false,
       "date_added": "2026-12-19",
       "last_updated": "2026-12-19",
       "last_change": "Added (new find)",
       "notes": "A five-year, English-taught, North American-style programme admitting just five doctoral students a year, with funding guaranteed to all of them. Note this is the Stockholm School of Economics, a private business university, and NOT Stockholm University / IIES, which this ledger tracks separately as EUR-08; the two institutions jointly organise the first-year core course programme (SDPE) but admit entirely separately, so you would apply to each on its own. Worth watching: the SEK 26,000 figure is the rate at admission and may change in later years, and the guarantee is described as unconditional on the Economics page but performance-conditional on the central fees page. Maintenance note: every fact here was read from hhs.se on 19 December 2026, and the deadline’s year is derived rather than printed — see the deadline field.",
-      "telegram_message_id": null,
-      "telegram_notified_30day": false,
+      "telegram_message_id": 205,
+      "telegram_notified_30day": true,
       "telegram_notified_7day": false
     },
     {
@@ -1700,7 +1700,7 @@
       "last_updated": "2026-12-19",
       "last_change": "Added (new find)",
       "notes": "UTS course code C02091. A genuinely funded Australian option with an unusual extra: alongside the standard RTP stipend and fee offsets there is a named Economics-specific award, the Ross Milbourne Research Scholarship. Two practical warnings. The application portal is shut as of 19 December 2026, with a replacement due \"mid to late January 2027\" — awkward timing, since both scholarship rounds open on 14 January 2027. And the EOI and the scholarship round are separate gates with separate dates, with no forward EOI date published, so check with the Business School HDR office before relying on the scholarship dates alone.",
-      "telegram_message_id": null,
+      "telegram_message_id": 207,
       "telegram_notified_30day": false,
       "telegram_notified_7day": false
     }
@@ -2944,7 +2944,7 @@
       "program_name": "PhD in Economics — University of Sydney",
       "change_type": "Updated",
       "details": "The 18 December 2026 international RTP submission deadline has now passed. This entry rolls forward to the next published rounds: international applicants next apply by 10 September 2027 (Research Period 1 and 2, 2028) and domestic applicants by 19 March 2027 (Research Period 3 & 4, 2027) - note these are different cohorts, not alternatives. Anyone who submitted by 18 December should expect outcomes from 26 February 2027. The next international round after September 2027 appears on the official timeline only as an estimated \"Mid-December 2027\", so it is not tracked as a date. Urgency moves from urgent to soon and the reminder flags are reset to track the new dates.",
-      "notified_telegram": false
+      "notified_telegram": true
     },
     {
       "date": "2026-12-19",
@@ -2952,7 +2952,7 @@
       "program_name": "PhD in Economics — Central European University (CEU)",
       "change_type": "Updated",
       "details": "Re-verified against CEU’s doctoral admissions and financial-aid pages ahead of this entry’s 30-day reminder, since it had not been checked since September. The 15 January 2027 deadline is unchanged and the round is open, but it carries a cutoff time this ledger did not have: 23:59 Central European Time. Decisions are posted 1-30 April 2027. The application fee, previously recorded as unpublished, is EUR 30 per candidate regardless of how many programs you apply to, non-refundable and not waivable, and is separate from the EUR 500 registration fee due only on accepting an offer. Full tuition coverage and the EUR 2,002 gross per month stipend for 48 months are both confirmed, and there is no separate financial-aid deadline — applying by 15 January carries automatic scholarship consideration as long as you tick interest in the Funding section of the form. English certificates must be no older than two years.",
-      "notified_telegram": false
+      "notified_telegram": true
     },
     {
       "date": "2026-12-19",
@@ -2960,7 +2960,7 @@
       "program_name": "PhD in Economics — Stockholm School of Economics (SSE)",
       "change_type": "Added (new find)",
       "details": "Added this pass. Funding is guaranteed to every admitted student: a tax-free scholarship of SEK 26,000 per month throughout the five-year programme, with no tuition and no application fee. The next deadline is 15 January 2027 at 23:59 CET and late applications are not accepted. Intake is five students a year. Note this is a different institution from Stockholm University / IIES, already tracked as EUR-08.",
-      "notified_telegram": false
+      "notified_telegram": true
     },
     {
       "date": "2026-12-19",
@@ -2968,7 +2968,7 @@
       "program_name": "Doctor of Philosophy (PhD Thesis: Economics) — University of Technology Sydney (UTS Business School)",
       "change_type": "Added (new find)",
       "details": "Added this pass. Funded through the RTP Stipend at AUD 40,500 per annum tax-free (confirmed as the 2027 rate) for up to 3.5 years, plus fee offsets for domestic students and the International Research Scholarship for international students, and an Economics-specific Ross Milbourne Scholarship on top. Scholarship rounds both open 14 January 2027, closing 11 March 2027 for domestic and 2 June 2027 for international applicants. Be aware the application portal is currently closed until a new form launches in mid to late January 2027.",
-      "notified_telegram": false
+      "notified_telegram": true
     },
     {
       "date": "2026-12-19",
@@ -2976,7 +2976,7 @@
       "program_name": "PhD Programme in Economics — Stockholm University / IIES",
       "change_type": "Updated",
       "details": "RePEc rank corrected. This entry carried \"Not in top 300\", which was wrong: the department appears in the live RePEc IDEAS economics-department table at #153, as \"Stockholms Universitet, Nationalekonomiska institutionen\" (November 2026 snapshot). The error surfaced while checking the rank of the Stockholm School of Economics, a different institution added to this ledger today as EUR-36. No deadline, funding or requirement details changed.",
-      "notified_telegram": false
+      "notified_telegram": true
     }
   ]
 }

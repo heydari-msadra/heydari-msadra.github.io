@@ -375,7 +375,7 @@
       "gre": "Required. The course page states \"The GRE General Test is a required part of the application, except for applicants with an Economics MSc from UCL or those currently enrolled on the UCL Economics MSc programme.\"",
       "other": "Prep English courses available via UCL for international students",
       "start": "October",
-      "deadline": "13 January 2027 at 5pm UK time for 2027 entry, with applications having opened 19 October 2026. This is now confirmed word-for-word from the live 2027-entry page and REPLACES the \"late January 2027\" estimate this ledger previously carried, which was wrong. The date applies to the MRes, which is the gateway year rather than a separate degree: the official page states \"The MRes is the first year of the five-year integrated MRes/PhD programme in Economics, and it is designed to provide the foundational training necessary for progression to the MPhil/PhD stage.\" No late-application window is published for the 2027 cycle (the 2026 cycle had one running to 27 March 2026), so treat 13 January 2027 as final.",
+      "deadline": "13 January 2027 at 5pm UK time for 2027 entry, with applications having opened 19 October 2026. The deadline applies to the MRes, which is the gateway year rather than a separate degree: the official page states \"The MRes is the first year of the five-year integrated MRes/PhD programme in Economics, and it is designed to provide the foundational training necessary for progression to the MPhil/PhD stage.\" No late-application window is published for the 2027 cycle, though the 2026 cycle had one running to 27 March 2026, so treat 13 January 2027 as final.",
       "refs": "2 (the course page states \"This course requires 2 references.\")",
       "appfee": "Not specified",
       "progfee": "GBP 32,600 per year, identical for UK and international students, full-time (2027 entry)",
@@ -389,7 +389,7 @@
       "notified_30day": true,
       "notified_7day": false,
       "telegram_message_id": 16,
-      "telegram_notified_30day": false,
+      "telegram_notified_30day": true,
       "telegram_notified_7day": false
     },
     {
@@ -1286,7 +1286,7 @@
       "notified_7day": true,
       "telegram_message_id": 85,
       "telegram_notified_30day": true,
-      "telegram_notified_7day": false
+      "telegram_notified_7day": true
     },
     {
       "id": "AUS-01",
@@ -1477,7 +1477,7 @@
       "notified_30day": true,
       "notified_7day": false,
       "telegram_message_id": 34,
-      "telegram_notified_30day": false,
+      "telegram_notified_30day": true,
       "telegram_notified_7day": false
     },
     {
@@ -2984,7 +2984,7 @@
       "program_name": "Economics MRes + MPhil/PhD — University College London (UCL)",
       "change_type": "Updated",
       "details": "Substantially corrected after the stored application URL was found to return HTTP 404. The real deadline for 2027 entry is 13 January 2027 at 5pm UK time, with applications open from 19 October 2026 - confirmed word-for-word from the live course page. This reinstates and sharpens a window that an earlier pass had removed as unverified, and replaces the \"late January 2027\" estimate this entry has carried since September, so the real deadline is 18 days away rather than the roughly 30 previously implied. The MRes is the first year of the five-year integrated MRes/PhD programme, so this is the operative deadline for the whole track. Funding has been rewritten from the department funding page: it is a set of competitive and largely partial awards - James Lanner Memorial Scholarship GBP 10,000 a year, Y.S and Rose Fung Bursary GBP 10,000 in total, a GBP 5,000 Scholarship for Financial Economics, the No Strings Attached Scholarship at PhD stage, plus UCL-wide ORS and GRS - and NOT the fully-funded GBP 26,825 stipend package that belongs to the separate Financial Economics programme in the School of Management. The Wolfson Postgraduate Scholarship is no longer listed and has been dropped. Tuition is GBP 32,600 a year for 2027 entry, the same for UK and international students. Urgency moves to urgent and the 30-day reminder flag is set.",
-      "notified_telegram": false
+      "notified_telegram": true
     },
     {
       "date": "2026-12-26",
@@ -2992,7 +2992,7 @@
       "program_name": "MPhil + DPhil in Economics — University of Oxford",
       "change_type": "Updated",
       "details": "Re-verified ahead of this entry's 30-day reminder, having gone unchecked since October. The deadline is unchanged and now confirmed word-for-word: 12:00 midday UK time on Tuesday 26 January 2027 for 2027-28 entry, and it remains the single round, with scholarship consideration automatic for anyone holding a course offer from it. The real change is tuition, which Oxford has now published for the actual entry year: the MPhil first year costs GBP 29,130 for home and GBP 34,850 for overseas students, and the DPhil GBP 12,780 home and GBP 32,690 overseas, superseding the 2026-27 figures this ledger carried. The previously recorded \"about 25 full-time places\" has been removed as unsupported - the page now reports this course's intake only as being included in the combined MPhil and DPhil Economics places. The over 1,200 scholarships expected across all courses for 2027-28 entry is unchanged.",
-      "notified_telegram": false
+      "notified_telegram": true
     },
     {
       "date": "2026-12-26",
@@ -3000,7 +3000,7 @@
       "program_name": "CDSE Doctoral Program in Economics — University of Mannheim (CDSE)",
       "change_type": "Updated",
       "details": "Re-verified after four months unchecked, and the deadlines now carry an explicit year for the first time. Applications for the Fall 2027 intake are open, the early application deadline is 15 January 2027 and the final application deadline is 31 March 2027, with no time of day published for either. Worth being clear about which one matters: 31 March 2027 is the deadline that gates admission, and applying before 15 January only means an application is \"treated as an early application\" - neither the apply page nor the CDSE admission-requirements page ties that date to funding eligibility or any other stated benefit, so this entry has deliberately not been given a 30-day reminder for it. The five-year funding commitment is confirmed verbatim, typically a scholarship in years one and two and research-assistant positions afterwards, with the ZEW Cooperation Track adding EUR 1,500 a month in year one. GRE detail is firmer too: required of everyone, sent via ETS code 0933, under two years old, all three sections considered, and explicitly no minimum score. Two faculty letters of recommendation are required.",
-      "notified_telegram": false
+      "notified_telegram": true
     }
   ]
 }

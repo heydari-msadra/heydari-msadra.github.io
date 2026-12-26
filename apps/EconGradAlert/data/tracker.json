@@ -1732,8 +1732,8 @@
       "last_updated": "2026-12-26",
       "last_change": "Added (new find)",
       "notes": "Added December 2026. Norway funds doctoral study as salaried employment rather than as study, which makes this one of the better-paid funded routes in Europe: there is no tuition, no application fee, and the post carries employee pension and statutory benefits. Two requirements are unusually light and worth knowing about - recommendation letters are optional, and the GRE is needed only if your Master's-level education is from outside the EEA/EU, the UK or Switzerland. Applications are made through Jobbnorge, linked from the Department vacancies page. RePEc rank #99 was read verbatim from the November 2026 snapshot.",
-      "telegram_message_id": null,
-      "telegram_notified_30day": false,
+      "telegram_message_id": 214,
+      "telegram_notified_30day": true,
       "telegram_notified_7day": false
     }
   ],
@@ -3040,7 +3040,7 @@
       "program_name": "PhD in Economics (PhD Research Fellowship) — University of Oslo (Department of Economics)",
       "change_type": "Added (new find)",
       "details": "Added this pass, and it is unusually well funded even by Nordic standards because Norway treats doctoral study as employment rather than study. Admitted candidates are appointed as PhD Research Fellows on NOK 590,000 to 650,000 a year depending on qualifications, for four years with 25% teaching and administrative duties, with 3-5 positions in this round, no tuition at all, and no application fee. The deadline is Friday 15 January 2027 and the call is live now. Requirements are lighter than most entries here: recommendation letters are optional, and the GRE is needed only if your Master's is from outside the EEA/EU, the UK or Switzerland, in which case 152 Quantitative and 153 Verbal are the minimums. A two-year Master's of 120 ECTS including a dissertation is required, and those finishing in spring 2027 can apply so long as the degree is done before 1 August 2027. One of the positions is earmarked for international or development economics and funded by the Norwegian Centre for International Economics. The department ranks #99 on RePEc.",
-      "notified_telegram": false
+      "notified_telegram": true
     }
   ]
 }

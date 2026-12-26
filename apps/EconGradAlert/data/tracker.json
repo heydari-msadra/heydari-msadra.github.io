@@ -5,7 +5,7 @@
     "coverage_note": "Master's and PhD programs in Economics across Europe, Asia, and Australia that offer some form of funding (scholarship, stipend, tuition waiver, or assistantship). Started as a curated seed list, not an exhaustive census; grows and refreshes over periodic automated passes.",
     "repec_source": "https://ideas.repec.org/top/top.econdept.html",
     "repec_snapshot": "November 2026",
-    "program_count": 53
+    "program_count": 54
   },
   "programs": [
     {
@@ -1703,6 +1703,38 @@
       "telegram_message_id": 207,
       "telegram_notified_30day": false,
       "telegram_notified_7day": false
+    },
+    {
+      "id": "EUR-37",
+      "degree": "PhD",
+      "name": "PhD in Economics (PhD Research Fellowship)",
+      "uni": "University of Oslo (Department of Economics)",
+      "repec_rank": "#99",
+      "region": "Europe",
+      "country": "Norway",
+      "city": "Oslo",
+      "link": "https://www.sv.uio.no/econ/english/about/vacancies/",
+      "ielts": "TOEFL or IELTS required unless exempt; no minimum score is published. Exempt if you are a native English speaker, hold a qualifying Master's from a Nordic institution, or hold a qualifying Master's taught in English.",
+      "toefl": "Same policy as IELTS - either test is accepted, with no published minimum score.",
+      "gre": "Required ONLY if your Master's-level education is from outside the EEA/EU, the UK or Switzerland. Must be no more than five years old at the deadline, with minimum scores of 152 Quantitative and 153 Verbal.",
+      "other": "Apply through Jobbnorge, directly at https://www.jobbnorge.no/en/available-jobs/job/311287/phd-research-fellowships-in-economics (announcement 311287). Required documents: application letter, a project proposal of 5-10 pages describing the research theme and agenda, CV, and copies of both transcripts with ECTS conversion and diplomas. Entry requirement is a two-year Master's degree (120 ECTS) including a Master's dissertation, or equivalent, in economics; candidates finishing in spring 2027 may apply provided the degree is completed before 1 August 2027. Anyone who has already completed a PhD in Economics is not eligible. One of the positions is funded by the Norwegian Centre for International Economics and requires a project related to international economics and/or development economics. Documents must be in English or a Scandinavian language, officially translated if originally in another language. MAINTENANCE NOTES: the stored link deliberately points at the Department vacancies page rather than the Jobbnorge advertisement, because the latter is taken down once the deadline passes. jobbnorge.no is JavaScript-only and returns no body to a direct automated read, but the r.jina.ai proxy retrieves the announcement in full, which is how the salary and position code were confirmed verbatim on 2026-12-26. The 7-day reminder flag trips 8 January 2027. When this call closes, the Department republishes on the same annual cycle with a 15 January deadline, so roll the year forward and reset all four notification flags.",
+      "start": "Autumn 2027 intake. The Department announces the call in December each year; candidates are notified shortly after the Department Board meeting in March 2027.",
+      "deadline": "Friday 15 January 2027. This is the live call, published on the Department of Economics vacancies page, and the Department states the deadline is 15 January every year. No time of day or timezone is published. Candidates are notified shortly after the Department Board meeting in March 2027.",
+      "refs": "None required - recommendation letters are explicitly optional. The Department asks instead for the names and contact details of relevant referees.",
+      "appfee": "None - this is a salaried vacancy applied for through Jobbnorge, not a fee-charging admissions round.",
+      "progfee": "None. PhD research fellows in Norway are employees rather than fee-paying students, so there is no tuition; only the small compulsory semester registration fee applies.",
+      "funding_status": "Yes — fully funded salaried position",
+      "funding_detail": "This is employment, not a stipend: successful applicants are appointed as PhD Research Fellows (position code SKO 1017) on a salary of NOK 590,000 to 650,000 per annum depending on qualifications. The appointment runs 4 years with 25% teaching and administrative duties, and 3-5 positions are available in this round. As a Norwegian public-sector employee the post carries pension membership and the country's statutory benefits, which the advertisement summarises as generous parental leave provisions and affordable, accessible childcare, plus a course curriculum, supervision, office space and access to departmental facilities.",
+      "urgency": "urgent",
+      "notified_30day": true,
+      "notified_7day": false,
+      "date_added": "2026-12-26",
+      "last_updated": "2026-12-26",
+      "last_change": "Added (new find)",
+      "notes": "Added December 2026. Norway funds doctoral study as salaried employment rather than as study, which makes this one of the better-paid funded routes in Europe: there is no tuition, no application fee, and the post carries employee pension and statutory benefits. Two requirements are unusually light and worth knowing about - recommendation letters are optional, and the GRE is needed only if your Master's-level education is from outside the EEA/EU, the UK or Switzerland. Applications are made through Jobbnorge, linked from the Department vacancies page. RePEc rank #99 was read verbatim from the November 2026 snapshot.",
+      "telegram_message_id": null,
+      "telegram_notified_30day": false,
+      "telegram_notified_7day": false
     }
   ],
   "change_log": [
@@ -3001,6 +3033,14 @@
       "change_type": "Updated",
       "details": "Re-verified after four months unchecked, and the deadlines now carry an explicit year for the first time. Applications for the Fall 2027 intake are open, the early application deadline is 15 January 2027 and the final application deadline is 31 March 2027, with no time of day published for either. Worth being clear about which one matters: 31 March 2027 is the deadline that gates admission, and applying before 15 January only means an application is \"treated as an early application\" - neither the apply page nor the CDSE admission-requirements page ties that date to funding eligibility or any other stated benefit, so this entry has deliberately not been given a 30-day reminder for it. The five-year funding commitment is confirmed verbatim, typically a scholarship in years one and two and research-assistant positions afterwards, with the ZEW Cooperation Track adding EUR 1,500 a month in year one. GRE detail is firmer too: required of everyone, sent via ETS code 0933, under two years old, all three sections considered, and explicitly no minimum score. Two faculty letters of recommendation are required.",
       "notified_telegram": true
+    },
+    {
+      "date": "2026-12-26",
+      "program_id": "EUR-37",
+      "program_name": "PhD in Economics (PhD Research Fellowship) — University of Oslo (Department of Economics)",
+      "change_type": "Added (new find)",
+      "details": "Added this pass, and it is unusually well funded even by Nordic standards because Norway treats doctoral study as employment rather than study. Admitted candidates are appointed as PhD Research Fellows on NOK 590,000 to 650,000 a year depending on qualifications, for four years with 25% teaching and administrative duties, with 3-5 positions in this round, no tuition at all, and no application fee. The deadline is Friday 15 January 2027 and the call is live now. Requirements are lighter than most entries here: recommendation letters are optional, and the GRE is needed only if your Master's is from outside the EEA/EU, the UK or Switzerland, in which case 152 Quantitative and 153 Verbal are the minimums. A two-year Master's of 120 ECTS including a dissertation is required, and those finishing in spring 2027 can apply so long as the degree is done before 1 August 2027. One of the positions is earmarked for international or development economics and funded by the Norwegian Centre for International Economics. The department ranks #99 on RePEc.",
+      "notified_telegram": false
     }
   ]
 }

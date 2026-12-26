@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Funded Economics Master's & PhD Programs Tracker",
-    "last_full_update": "2026-12-19",
+    "last_full_update": "2026-12-26",
     "coverage_note": "Master's and PhD programs in Economics across Europe, Asia, and Australia that offer some form of funding (scholarship, stipend, tuition waiver, or assistantship). Started as a curated seed list, not an exhaustive census; grows and refreshes over periodic automated passes.",
     "repec_source": "https://ideas.repec.org/top/top.econdept.html",
     "repec_snapshot": "November 2026",
@@ -353,7 +353,7 @@
       "last_updated": "2026-11-14",
       "last_change": "Call opened 3 Nov 2026 and deadline now published as 18 Jan 2027, 11:59pm CET",
       "notes": "Seed entry Aug 2026; the 43rd-cycle announcement this entry was waiting on has arrived (call opens 3 Nov 2026), so it is no longer a dead cycle. The closing date for that call is still unpublished — re-check once the call actually opens in November.",
-      "urgency": "soon",
+      "urgency": "urgent",
       "notified_30day": true,
       "notified_7day": false,
       "telegram_message_id": 15,
@@ -1283,7 +1283,7 @@
       "notes": "New find Sep 2026; a well-regarded Singapore economics department not previously tracked, and a third Singapore option alongside NUS (ASA-01) and NTU (ASA-04). The stipend tiering by citizenship is worth noting for international applicants — the foreign-student rate (SGD 2,500 rising to SGD 3,000) is the relevant one and is materially below the Singapore-citizen rate. The SMU pages returned empty bodies to automated fetches, so the figures here rest on search corroboration of the official scholarship and admissions pages rather than a direct fetch; the RePEc rank (#198) was confirmed against the live August 2026 table. FETCH BLOCKER found 28 Nov 2026: economics.smu.edu.sg is a JavaScript-only host for automated fetches. Both /phd-economics and /programmes/phd-economics, plus the subdomain root and www.smu.edu.sg, all return HTTP 200 with a ZERO-character body, so there are no navigation links to follow and no content to read - this is not a wrong-slug problem. The 1 August - 31 December annual window (making 31 December 2026 the operative date for the August 2027 intake) therefore remains UNVERIFIED against a primary source. Do not spend repeated fetch calls here; it needs a JS-capable fetch or a manual check. The 30-day reminder flag is not yet due as of 28 Nov (31 December is 33 days out) but will be due on the next pass.",
       "urgency": "urgent",
       "notified_30day": true,
-      "notified_7day": false,
+      "notified_7day": true,
       "telegram_message_id": 85,
       "telegram_notified_30day": true,
       "telegram_notified_7day": false
@@ -1474,7 +1474,7 @@
       "last_change": "Reopened - 2027 rounds published (R1 25 Jan 2027); scheme renamed UQGRSS, stipend AUD 39,220",
       "notes": "Scholarship is university-wide (RTP/UQGRSS), not economics-specific, but School of Economics PhD candidates are eligible. Stipend reconfirmed by direct fetch this pass: AUD 39,220 per annum tax free (2026 rate, indexed annually), plus tuition and single OSHC for international candidates, for 3.5 years with the possibility of one extension. All four notification flags were deliberately reset to false this pass because the deadline that earned them has passed and no next cycle is announced yet - this keeps telegram_sync.py able to send fresh 30/7-day reminders once UQ publishes the new round dates (expected imminently; check first thing next run). | 2026-11-14: the three 2027 rounds are now published and the scheme has been renamed to Graduate Research School Scholarships (UQGRSS). Rounds are no longer split by domestic/international - all three are open to both.",
       "urgency": "soon",
-      "notified_30day": false,
+      "notified_30day": true,
       "notified_7day": false,
       "telegram_message_id": 34,
       "telegram_notified_30day": false,

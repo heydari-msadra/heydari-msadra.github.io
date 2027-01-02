@@ -37,7 +37,7 @@
       "notified_30day": true,
       "notified_7day": false,
       "telegram_message_id": 4,
-      "telegram_notified_30day": false,
+      "telegram_notified_30day": true,
       "telegram_notified_7day": false
     },
     {
@@ -165,7 +165,7 @@
       "notified_30day": true,
       "notified_7day": false,
       "telegram_message_id": 9,
-      "telegram_notified_30day": false,
+      "telegram_notified_30day": true,
       "telegram_notified_7day": false
     },
     {
@@ -261,7 +261,7 @@
       "notified_30day": true,
       "notified_7day": false,
       "telegram_message_id": 12,
-      "telegram_notified_30day": false,
+      "telegram_notified_30day": true,
       "telegram_notified_7day": false
     },
     {
@@ -293,7 +293,7 @@
       "notified_30day": true,
       "notified_7day": false,
       "telegram_message_id": 13,
-      "telegram_notified_30day": false,
+      "telegram_notified_30day": true,
       "telegram_notified_7day": false
     },
     {
@@ -453,7 +453,7 @@
       "notified_30day": true,
       "notified_7day": false,
       "telegram_message_id": 18,
-      "telegram_notified_30day": false,
+      "telegram_notified_30day": true,
       "telegram_notified_7day": false
     },
     {
@@ -677,7 +677,7 @@
       "notified_30day": true,
       "notified_7day": false,
       "telegram_message_id": 61,
-      "telegram_notified_30day": false,
+      "telegram_notified_30day": true,
       "telegram_notified_7day": false
     },
     {
@@ -741,7 +741,7 @@
       "notified_30day": true,
       "notified_7day": false,
       "telegram_message_id": 74,
-      "telegram_notified_30day": false,
+      "telegram_notified_30day": true,
       "telegram_notified_7day": false
     },
     {
@@ -1637,7 +1637,7 @@
       "notified_30day": true,
       "notified_7day": false,
       "telegram_message_id": 175,
-      "telegram_notified_30day": false,
+      "telegram_notified_30day": true,
       "telegram_notified_7day": false
     },
     {
@@ -3048,7 +3048,7 @@
       "program_name": "PhD in Economics — Singapore Management University (SMU), School of Economics",
       "change_type": "Updated",
       "details": "The 31 December 2026 deadline passed; rolled forward to the next annual cycle, 1 August to 31 December 2027, for the August 2028 intake.",
-      "notified_telegram": false
+      "notified_telegram": true
     },
     {
       "date": "2027-01-02",
@@ -3056,7 +3056,7 @@
       "program_name": "PhD in Economics — Sciences Po",
       "change_type": "Updated",
       "details": "Deadlines corrected to the 2027 cycle: session 1 closes 26 January 2027 at 11:59 p.m. Paris time (the entry had carried the superseded 2026 dates), session 2 closes 18 May 2027; application fee confirmed at EUR 100.",
-      "notified_telegram": false
+      "notified_telegram": true
     },
     {
       "date": "2027-01-02",
@@ -3064,7 +3064,7 @@
       "program_name": "MRes/PhD in Finance & Economics — University of Warwick (Warwick Business School)",
       "change_type": "Updated",
       "details": "Deadline of 30 January 2027 and start date of 27 September 2027 confirmed word-for-word from the official WBS page, resolving the provisional status this entry has carried since November 2026.",
-      "notified_telegram": false
+      "notified_telegram": true
     },
     {
       "date": "2027-01-02",
@@ -3072,7 +3072,7 @@
       "program_name": "Doctoral Program in Economics (Munich Graduate School of Economics, MGSE) — Ludwig-Maximilians-Universität München (LMU Munich)",
       "change_type": "Updated",
       "details": "Closing time confirmed word-for-word as 31 January 2027 at 11:59 p.m. CET; the entry previously recorded that no time of day was published.",
-      "notified_telegram": false
+      "notified_telegram": true
     },
     {
       "date": "2027-01-02",
@@ -3080,7 +3080,7 @@
       "program_name": "PhD in Economics (Quantitative Economics track) — Goethe University Frankfurt — Graduate School of Economics, Finance, and Management (GSEFM)",
       "change_type": "Updated",
       "details": "Re-verified against the official deadlines and financial-aid pages: the 31 January Stage 1 deadline stands for the 2027 cycle, and the semester registration fee has risen to approximately EUR 390 from approximately EUR 377.",
-      "notified_telegram": false
+      "notified_telegram": true
     },
     {
       "date": "2027-01-02",
@@ -3088,7 +3088,7 @@
       "program_name": "PhD in Economics — Vienna Graduate School of Economics (VGSE) — University of Vienna / WU Vienna",
       "change_type": "Updated",
       "details": "The official VGSE website has gone offline (vgse.at and vgse.univie.ac.at both redirect to a \"not found\" page), so the 31 January 2027 Round 1 close could not be reconfirmed and a conflicting indication of 15 February has surfaced; the link now points at a working University of Vienna page and the date is marked unconfirmed.",
-      "notified_telegram": false
+      "notified_telegram": true
     }
   ]
 }
